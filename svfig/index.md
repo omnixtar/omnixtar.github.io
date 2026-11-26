@@ -11,7 +11,7 @@ title: Codex Omnia Possibilia
 
 ### SVFIG (Silicon Valley FORTH Interest Group)
 - [FORTH Day November 21 2026, Phoscript: a FORTH like metaprogramming shell as a unified interface in 
-AI enabled ecosystems](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-11.pdf) [[YouTube]](https://www.youtube.com/watch?v=Ory7hLv9zbA)
+AI enabled ecosystems](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-11.pdf) [[YouTube]](https://www.youtube.com/watch?v=Ory7hLv9zbA) [[Bilibili]](https://www.bilibili.com/video/BV1841EziEUw/)
 - [October 24 2026, Minimised hash code for maximising 3D collaborative world building with FORTH derived metaprogramming shell](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-10.pdf) [[YouTube]](https://youtu.be/cBHvgQWqs_s) [[Bilibili]](https://www.bilibili.com/video/BV1bb1EzNERo/)
 - August 22 2026, BBF007 Bootstrapping Delta AGI using Delta AI – Why Frontier AIs are nice but not essential? [[Part A]](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-08-A.pdf) [[Part B]](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-08-B.pdf) [[YouTube]](https://www.youtube.com/watch?v=WFcDZ5WjfeI)[[Bilibili]](https://www.bilibili.com/video/BV1JXt864EBX/)
 - [July 25 2026, BBF006 Extending “word embedding” in Large Language Model to include “stack-words” (stack machine words)](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-07.pdf) [[YouTube]](https://youtu.be/E8QnhUzmJDw)
