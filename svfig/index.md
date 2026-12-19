@@ -10,6 +10,8 @@ title: Codex Omnia Possibilia
 </td></tr></table>
 
 ### SVFIG (Silicon Valley FORTH Interest Group)
+- [December 19 2026, LLASMA 
+Grounding Q&A Loop](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-12.pdf)
 - [FORTH Day November 21 2026, Phoscript: a FORTH like metaprogramming shell as a unified interface in 
 AI enabled ecosystems](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-11.pdf) [[YouTube]](https://www.youtube.com/watch?v=Ory7hLv9zbA) [[Bilibili]](https://www.bilibili.com/video/BV1841EziEUw/)
 - [October 24 2026, Minimised hash code for maximising 3D collaborative world building with FORTH derived metaprogramming shell](https://omnixtar.github.io/svfig/OXW-SVFIG-2026-10.pdf) [[YouTube]](https://youtu.be/cBHvgQWqs_s) [[Bilibili]](https://www.bilibili.com/video/BV1bb1EzNERo/)
