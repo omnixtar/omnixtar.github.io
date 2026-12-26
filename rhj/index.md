@@ -1,4 +1,4 @@
-**Omnihash** has a magical mathematical property called the **“recursive hash joint property”** which states that the hash of a string plus a hash of a user's public key expresses the **ownership of the digital assets** represented by the said string. 
+**Omnihash** has a magical mathematical property called the **“recursive hash joint property”** which states that the hash of a string plus a hash of a user's public key expresses the **ownership of the digital assets** represented by the said string. [[DEMO]](./demo.html)
 - Subsequently, the hash of a string plus the composite hash expresses additional associative property between the digital asset represented by the string and the input composite hash. 
 - The add and hash operation can be performed ad infinitum:
 
@@ -9,4 +9,4 @@
 - h4 = H(s3+h3)
 - …. 
 
-[[DEMO]](./demo.html)
+
