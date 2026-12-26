@@ -9,4 +9,4 @@
 - h4 = H(s3+h3)
 - …. 
 
-[DEMO](./demo.html)
+[[DEMO]](./demo.html)
