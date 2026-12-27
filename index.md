@@ -1,7 +1,9 @@
 <h1 style="text-align: center;">Omni*Web</h1>
 <h2 style="text-align: center;">omnixtar.github.io</h2>
 
-**Omnihash** has a magical mathematical property called the **“recursive hash joint property”** which states that the hash of a string plus a hash of a user's public key expresses the **ownership of the digital assets** represented by the said string. [[DEMO]](./rhj/demo.html)
+**Omnihash** has a magical mathematical property called the **“recursive hash joint property”** which states that the hash of a string plus a hash of a user's public key expresses the **ownership of the digital assets** represented by the said string. 
+-[[DEMO: Recursive Hash Joint Property]](./rhj/demo.html)
+-[[Omnihash Hashfile]](./rhj/demo.html)
 - Subsequently, the hash of a string plus the composite hash expresses additional associative property between the digital asset represented by the string and the input composite hash. 
 - The add and hash operation can be performed ad infinitum:
 
