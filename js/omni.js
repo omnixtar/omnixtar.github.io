@@ -165,7 +165,8 @@ var Phos=function(){
               else if (in_array($v, array_keys($CDW))) {
                   var $WA = $CDW[$v];
                   if (end($WA) == ';') array_pop($WA); // remove ; in definition before execution
-                  S0.CDW.push([ $v, $vk, {} ]); // console.log(1176, 'before FGLA', JSON.stringify(S0.CDW)); // await FGLA($WA);
+                  // S0.CDW.push([ $v, $vk, {} ]); // console.log(1176, 'before FGLA', JSON.stringify(S0.CDW)); // await FGLA($WA);
+                  S0.CDW.push([ $v, $vk, arguments[0] ]); // 20261230 for "look ahead" words like help: or control/branch words
                   FGLA($WA); S0.CDW.pop(); // console.log(1183, 'after FGLA', JSON.stringify(S0.CDW));
                   S0.cda = end(S0.CDW);
               } 
