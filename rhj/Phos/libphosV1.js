@@ -1574,9 +1574,9 @@ function PhosV1() {
         s.push(data.split("/").join("_").split("+").join("-"))}
 
 }
-window.Phos = Phos;
+window.PhosV1 = PhosV1;
 export {
-    Phos
+    PhosV1
 };
 window.S = [];
 window.S[0] = {};
