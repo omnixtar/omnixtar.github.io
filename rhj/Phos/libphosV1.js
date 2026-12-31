@@ -52,7 +52,7 @@ window.W = window;
 window._ = window;
 window.E = eval;
 window.uuid = uuidv4;
-function Phos() {
+function PhosV1() {
     this.VM = window.S.pop();
     var $ = this;
     var S = [];
@@ -1584,7 +1584,7 @@ window.S[0].dlb = {};
 window.S[0].VM = {};
 var S0 = window.S[0];
 window.S.push('PHOS');
-window.M = new Phos();
+window.M = new PhosV1();
 S0.VM['PHOS'] = window.M;
 W.VM = window.S[0].VM;
 M.F(': B_F SESSION: s: ; : F_O dup: dup: to: clog: body getn: 0 i: div ce: 2 pick: ih: ac: ; : AJAX B: B_F F_O ; : A_SS B: s_ss F_O ;');
